@@ -1,5 +1,4 @@
-# Git workflow from the browser
-
+If you are confident using `git` from the command line of your computer. Please do so. If not, then follow this guide to contribute to the project through Github's web interface.
 
 ### <a name="create_branch">Create a branch</a>
 
