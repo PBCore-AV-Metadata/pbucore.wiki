@@ -28,12 +28,12 @@ This should be a small set of work, such as modifying the xsl stylesheet to map 
   ![image](https://cloud.githubusercontent.com/assets/1507490/6157558/321dabc0-b1f7-11e4-8be2-2a2f0afb1e4c.png)
 
 ### <a name="commit_files">Commit your changed file to your branch on Github.</a>
-1. After you are satisfied with the changes you made to your file on your computer, you are ready to commit it to __*your branch*__ in the Github repository. From the screen in [Copy file](#copy_file), click on the "Edit" icon (with the pencil, toward the left of the screen).
+1. After you are satisfied with the changes you made to your file on your computer, you are ready to commit it to __*your branch*__ in the Github repository. From the screen in ["Copy the file to your computer for editing"](#copy_file), click on the "Edit" icon (with the pencil, toward the left of the screen).
 
   ![image](https://cloud.githubusercontent.com/assets/1507490/6158148/ab64c036-b1fc-11e4-874b-34abc392831b.png)
 
 
-1. Here you are presented with the Github editor. Copy and paste the file from your computer into the editor. Keep the "Spaces", "4", and "no wrap" settings as is.
+1. Here you are presented with the Github editor. Copy and paste the file from your computer into the editor.
 
   ![image](https://cloud.githubusercontent.com/assets/1507490/6159043/7161ff76-b205-11e4-8de6-b22782e64ae2.png)
 
